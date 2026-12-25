@@ -56,6 +56,63 @@
   ],
   "projects": [
     {
+      "slug": "Summer-Christmas",
+      "title": "Summer Christmas",
+      "year": "2026",
+      "type": "Personal work",
+      "role": "",
+      "agency": "",
+      "client": "",
+      "tags": [],
+      "summary": "",
+      "thumb": {
+        "file": "08_00000.png",
+        "w": 1500,
+        "h": 2000
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Spending Christmas in Australia this year, and it’s my first time experiencing a summer Christmas! ☀️\nIt was so hot the other day, so ToastBaby is hiding in a cool snow globe! 🔮🍦\nHope everyone’s having a lovely Christmas!💖",
+          "col": 1,
+          "span": 6
+        },
+        {
+          "type": "media",
+          "file": "08_00000.png",
+          "w": 1500,
+          "h": 2000,
+          "width": "70%",
+          "col": 1,
+          "span": 6
+        },
+        {
+          "type": "media",
+          "file": "bird_00000.png",
+          "w": 1500,
+          "h": 2000,
+          "alt": "",
+          "caption": "",
+          "col": 9,
+          "span": 4,
+          "newRow": true
+        },
+        {
+          "type": "media",
+          "file": "tree_00000.png",
+          "w": 1500,
+          "h": 2000,
+          "alt": "",
+          "caption": "",
+          "col": 5,
+          "span": 4
+        }
+      ],
+      "coverTopDark": true,
+      "cardColor": "#e195f3",
+      "coverPosition": "47.9% 43%"
+    },
+    {
       "slug": "halloween-party",
       "title": "halloween party",
       "year": "2026",
